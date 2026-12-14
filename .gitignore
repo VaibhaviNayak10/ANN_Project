@@ -16,9 +16,9 @@ __pycache__/
 .vscode/
 
 # Model files
-*.h5
+
 *.keras
-*.pkl
+
 *.joblib
 saved_models/
 
